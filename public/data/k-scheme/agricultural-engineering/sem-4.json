@@ -1,0 +1,798 @@
+{
+  "id": "k-scheme:agricultural-engineering:sem-4",
+  "schemeId": "k-scheme",
+  "scheme": "K-Scheme",
+  "schemeShortName": "K",
+  "branchId": "agricultural-engineering",
+  "branch": "Agricultural Engineering",
+  "branchCode": "AL",
+  "programmeOfficialName": "AL - Diploma In Agricultural Engineering",
+  "semester": 4,
+  "semesterLabel": "Semester 4",
+  "pattern": "semester",
+  "academicYear": "2026-27",
+  "status": "complete",
+  "issues": [],
+  "totalCredits": 20,
+  "totalMaximumMarks": 850,
+  "officialTotals": {
+    "credits": 20,
+    "maximumMarks": 850
+  },
+  "source": {
+    "documentTitle": "MSBTE K-Scheme Curriculum - Agricultural Engineering (AL) - Semester 4",
+    "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+    "portalUrl": "https://econtent.msbte.edu.in/curriculum_search/",
+    "request": {
+      "scheme": "K",
+      "course_code": "AL"
+    },
+    "locator": "Official K-Scheme scheme table: Semester 4, AL",
+    "pages": [],
+    "verified": true,
+    "verifiedAt": "2026-12-16",
+    "verificationNote": "Parsed from the official MSBTE curriculum scheme table; subject component maxima, theory totals, credits and the semester total row were reconciled programmatically. No values were inferred."
+  },
+  "subjects": [
+    {
+      "id": "314301",
+      "title": "ENVIRONMENTAL EDUCATION AND SUSTAINABILITY",
+      "abbr": "EES",
+      "code": "314301",
+      "type": "VEC",
+      "credits": 2,
+      "totalMaximumMarks": 125,
+      "components": [
+        {
+          "id": "fa-th",
+          "key": "FA-TH",
+          "label": "Formative Assessment - Theory (FA-TH)",
+          "max": 30,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-th",
+          "key": "SA-TH",
+          "label": "Summative Assessment - Theory (SA-TH)",
+          "max": 70,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "theory-aggregate",
+          "type": "aggregate_min",
+          "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+          "components": [
+            "FA-TH",
+            "SA-TH"
+          ],
+          "min": 40
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Agricultural Engineering (AL) - Semester 4",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 4, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "314302",
+      "title": "FARM POWER AND MACHINERY MANAGEMENT",
+      "abbr": "FPM",
+      "code": "314302",
+      "type": "DSC",
+      "credits": 4,
+      "totalMaximumMarks": 175,
+      "components": [
+        {
+          "id": "fa-th",
+          "key": "FA-TH",
+          "label": "Formative Assessment - Theory (FA-TH)",
+          "max": 30,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-th",
+          "key": "SA-TH",
+          "label": "Summative Assessment - Theory (SA-TH)",
+          "max": 70,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "theory-aggregate",
+          "type": "aggregate_min",
+          "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+          "components": [
+            "FA-TH",
+            "SA-TH"
+          ],
+          "min": 40
+        },
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Agricultural Engineering (AL) - Semester 4",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 4, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "314303",
+      "title": "HYDRAULICS",
+      "abbr": "HYD",
+      "code": "314303",
+      "type": "DSC",
+      "credits": 4,
+      "totalMaximumMarks": 175,
+      "components": [
+        {
+          "id": "fa-th",
+          "key": "FA-TH",
+          "label": "Formative Assessment - Theory (FA-TH)",
+          "max": 30,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-th",
+          "key": "SA-TH",
+          "label": "Summative Assessment - Theory (SA-TH)",
+          "max": 70,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "theory-aggregate",
+          "type": "aggregate_min",
+          "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+          "components": [
+            "FA-TH",
+            "SA-TH"
+          ],
+          "min": 40
+        },
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Agricultural Engineering (AL) - Semester 4",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 4, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "314304",
+      "title": "THEORY OF MACHINE AND MACHINE DESIGN",
+      "abbr": "TOD",
+      "code": "314304",
+      "type": "AEC",
+      "credits": 3,
+      "totalMaximumMarks": 125,
+      "components": [
+        {
+          "id": "fa-th",
+          "key": "FA-TH",
+          "label": "Formative Assessment - Theory (FA-TH)",
+          "max": 30,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-th",
+          "key": "SA-TH",
+          "label": "Summative Assessment - Theory (SA-TH)",
+          "max": 70,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "theory-aggregate",
+          "type": "aggregate_min",
+          "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+          "components": [
+            "FA-TH",
+            "SA-TH"
+          ],
+          "min": 40
+        },
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Agricultural Engineering (AL) - Semester 4",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 4, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "314001",
+      "title": "ANALYSIS OF SOIL AND WATER",
+      "abbr": "ASW",
+      "code": "314001",
+      "type": "SEC",
+      "credits": 2,
+      "totalMaximumMarks": 50,
+      "components": [
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Agricultural Engineering (AL) - Semester 4",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 4, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "314002",
+      "title": "ORGANIC FARMING",
+      "abbr": "OFA",
+      "code": "314002",
+      "type": "DSC",
+      "credits": 2,
+      "totalMaximumMarks": 50,
+      "components": [
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Agricultural Engineering (AL) - Semester 4",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 4, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    }
+  ],
+  "electiveGroups": [
+    {
+      "id": "group-1",
+      "label": "Elective 1",
+      "officialLabel": "ELECTIVE COURSE- I (Any - One )",
+      "choose": 1,
+      "options": [
+        {
+          "id": "314305",
+          "title": "HEAT TRANSFER AND REFRIGERATION",
+          "abbr": "HTR",
+          "code": "314305",
+          "type": "DSE",
+          "credits": 3,
+          "totalMaximumMarks": 150,
+          "components": [
+            {
+              "id": "fa-th",
+              "key": "FA-TH",
+              "label": "Formative Assessment - Theory (FA-TH)",
+              "max": 30,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-th",
+              "key": "SA-TH",
+              "label": "Summative Assessment - Theory (SA-TH)",
+              "max": 70,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "fa-pr",
+              "key": "FA-PR",
+              "label": "Formative Assessment - Practical (FA-PR)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-pr",
+              "key": "SA-PR",
+              "label": "Summative Assessment - Practical (SA-PR)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            }
+          ],
+          "passRules": [
+            {
+              "id": "theory-aggregate",
+              "type": "aggregate_min",
+              "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+              "components": [
+                "FA-TH",
+                "SA-TH"
+              ],
+              "min": 40
+            },
+            {
+              "id": "fa-pr-min",
+              "type": "component_min",
+              "label": "FA-PR minimum",
+              "components": [
+                "FA-PR"
+              ],
+              "min": 10
+            },
+            {
+              "id": "sa-pr-min",
+              "type": "component_min",
+              "label": "SA-PR minimum",
+              "components": [
+                "SA-PR"
+              ],
+              "min": 10
+            }
+          ],
+          "source": {
+            "documentTitle": "MSBTE K-Scheme Curriculum - Agricultural Engineering (AL) - Semester 4",
+            "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+            "locator": "Official scheme table - Semester 4, Sr. No.",
+            "pages": [],
+            "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+            "verified": true,
+            "retrievedAt": "2026-12-16"
+          }
+        },
+        {
+          "id": "314306",
+          "title": "NON CONVENTIONAL ENERGY TECHNOLOGY",
+          "abbr": "NCT",
+          "code": "314306",
+          "type": "DSE",
+          "credits": 3,
+          "totalMaximumMarks": 150,
+          "components": [
+            {
+              "id": "fa-th",
+              "key": "FA-TH",
+              "label": "Formative Assessment - Theory (FA-TH)",
+              "max": 30,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-th",
+              "key": "SA-TH",
+              "label": "Summative Assessment - Theory (SA-TH)",
+              "max": 70,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "fa-pr",
+              "key": "FA-PR",
+              "label": "Formative Assessment - Practical (FA-PR)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-pr",
+              "key": "SA-PR",
+              "label": "Summative Assessment - Practical (SA-PR)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            }
+          ],
+          "passRules": [
+            {
+              "id": "theory-aggregate",
+              "type": "aggregate_min",
+              "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+              "components": [
+                "FA-TH",
+                "SA-TH"
+              ],
+              "min": 40
+            },
+            {
+              "id": "fa-pr-min",
+              "type": "component_min",
+              "label": "FA-PR minimum",
+              "components": [
+                "FA-PR"
+              ],
+              "min": 10
+            },
+            {
+              "id": "sa-pr-min",
+              "type": "component_min",
+              "label": "SA-PR minimum",
+              "components": [
+                "SA-PR"
+              ],
+              "min": 10
+            }
+          ],
+          "source": {
+            "documentTitle": "MSBTE K-Scheme Curriculum - Agricultural Engineering (AL) - Semester 4",
+            "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+            "locator": "Official scheme table - Semester 4, Sr. No.",
+            "pages": [],
+            "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+            "verified": true,
+            "retrievedAt": "2026-12-16"
+          }
+        },
+        {
+          "id": "314307",
+          "title": "SOIL MECHANICS",
+          "abbr": "SMS",
+          "code": "314307",
+          "type": "DSE",
+          "credits": 3,
+          "totalMaximumMarks": 150,
+          "components": [
+            {
+              "id": "fa-th",
+              "key": "FA-TH",
+              "label": "Formative Assessment - Theory (FA-TH)",
+              "max": 30,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-th",
+              "key": "SA-TH",
+              "label": "Summative Assessment - Theory (SA-TH)",
+              "max": 70,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "fa-pr",
+              "key": "FA-PR",
+              "label": "Formative Assessment - Practical (FA-PR)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-pr",
+              "key": "SA-PR",
+              "label": "Summative Assessment - Practical (SA-PR)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            }
+          ],
+          "passRules": [
+            {
+              "id": "theory-aggregate",
+              "type": "aggregate_min",
+              "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+              "components": [
+                "FA-TH",
+                "SA-TH"
+              ],
+              "min": 40
+            },
+            {
+              "id": "fa-pr-min",
+              "type": "component_min",
+              "label": "FA-PR minimum",
+              "components": [
+                "FA-PR"
+              ],
+              "min": 10
+            },
+            {
+              "id": "sa-pr-min",
+              "type": "component_min",
+              "label": "SA-PR minimum",
+              "components": [
+                "SA-PR"
+              ],
+              "min": 10
+            }
+          ],
+          "source": {
+            "documentTitle": "MSBTE K-Scheme Curriculum - Agricultural Engineering (AL) - Semester 4",
+            "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+            "locator": "Official scheme table - Semester 4, Sr. No.",
+            "pages": [],
+            "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+            "verified": true,
+            "retrievedAt": "2026-12-16"
+          }
+        }
+      ]
+    }
+  ]
+}

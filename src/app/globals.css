@@ -1,0 +1,177 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  .dark {
+    color-scheme: dark;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100;
+    font-feature-settings: 'kern';
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    @apply bg-indigo-100 text-indigo-950 dark:bg-indigo-900 dark:text-indigo-50;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-indigo-500 ring-offset-2 ring-offset-white dark:ring-offset-slate-950;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-slate-200/80 bg-white shadow-card dark:border-slate-800 dark:bg-slate-900;
+  }
+
+  .btn {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply btn bg-indigo-600 text-white shadow-sm hover:bg-indigo-700 active:bg-indigo-800 dark:bg-indigo-500 dark:hover:bg-indigo-400 dark:active:bg-indigo-300;
+  }
+
+  .btn-secondary {
+    @apply btn border border-slate-200 bg-white text-slate-700 shadow-sm hover:border-slate-300 hover:bg-slate-50 active:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-slate-600 dark:hover:bg-slate-800;
+  }
+
+  .btn-ghost {
+    @apply btn text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white;
+  }
+
+  .btn-danger {
+    @apply btn border border-rose-200 bg-rose-50 text-rose-700 hover:bg-rose-100 dark:border-rose-900/60 dark:bg-rose-950/40 dark:text-rose-300 dark:hover:bg-rose-950/70;
+  }
+
+  .field {
+    @apply h-11 w-full rounded-xl border border-slate-200 bg-white px-3 text-base font-semibold tabular-nums text-slate-900 shadow-sm transition placeholder:font-normal placeholder:text-slate-300 hover:border-slate-300 focus:border-indigo-500 focus:outline-none focus:ring-4 focus:ring-indigo-500/15 dark:border-slate-700 dark:bg-slate-950/60 dark:text-slate-50 dark:placeholder:text-slate-600 dark:hover:border-slate-600;
+  }
+
+  .field-error {
+    @apply border-rose-400 focus:border-rose-500 focus:ring-rose-500/15 dark:border-rose-500;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold leading-none;
+  }
+
+  /* Official MSBTE-style select box used by the scheme / programme / semester search panel. */
+  .msbte-select {
+    @apply h-11 w-full cursor-pointer appearance-none rounded-md border border-slate-300 bg-white bg-[length:16px_16px] bg-[right_0.75rem_center] bg-no-repeat px-3 pr-10 text-sm font-medium text-slate-900 shadow-sm transition-colors focus:border-[#007bff] focus:outline-none focus:ring-2 focus:ring-[#007bff]/25 disabled:cursor-not-allowed disabled:border-slate-200 disabled:bg-slate-100 disabled:text-slate-500 dark:border-slate-600 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-sky-400 dark:focus:ring-sky-400/25 dark:disabled:border-slate-800 dark:disabled:bg-slate-800/60 dark:disabled:text-slate-400;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3E%3Cpath stroke='%2394a3b8' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.75' d='M6 8l4 4 4-4'/%3E%3C/svg%3E");
+  }
+
+  .section-eyebrow {
+    @apply text-xs font-bold uppercase tracking-[0.14em] text-indigo-600 dark:text-indigo-400;
+  }
+
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .pb-safe {
+    padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+  }
+
+  /* Long-form readable content for legal, FAQ and guide pages. */
+  .legal-prose {
+    @apply text-[15px] leading-7 text-slate-700 dark:text-slate-300;
+  }
+  .legal-prose > * + * {
+    @apply mt-4;
+  }
+  .legal-prose h2 {
+    @apply mt-8 text-xl font-extrabold tracking-tight text-slate-900 dark:text-white;
+  }
+  .legal-prose h3 {
+    @apply mt-6 text-base font-bold text-slate-900 dark:text-white;
+  }
+  .legal-prose p {
+    @apply leading-7;
+  }
+  .legal-prose ul {
+    @apply list-disc space-y-1.5 pl-6;
+  }
+  .legal-prose ol {
+    @apply list-decimal space-y-1.5 pl-6;
+  }
+  .legal-prose a {
+    @apply font-semibold text-indigo-700 underline decoration-indigo-300 underline-offset-2 hover:text-indigo-900 dark:text-indigo-300 dark:hover:text-indigo-200;
+  }
+  .legal-prose strong {
+    @apply font-bold text-slate-900 dark:text-white;
+  }
+  .legal-prose table {
+    @apply w-full border-collapse overflow-hidden rounded-lg text-sm;
+  }
+  .legal-prose th,
+  .legal-prose td {
+    @apply border border-slate-200 px-3 py-2 text-left align-top dark:border-slate-700;
+  }
+  .legal-prose th {
+    @apply bg-slate-50 font-bold text-slate-900 dark:bg-slate-800 dark:text-white;
+  }
+  .legal-prose blockquote {
+    @apply border-l-4 border-indigo-300 bg-indigo-50/60 px-4 py-3 text-slate-700 dark:border-indigo-700 dark:bg-indigo-950/30 dark:text-slate-300;
+  }
+}
+
+/* Hidden report node used only while generating a PDF/image (must stay rendered). */
+.report-offscreen {
+  position: fixed;
+  left: -10000px;
+  top: 0;
+  width: 794px;
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Keep number inputs compact and remove native spinners in supporting browsers. */
+input[type='number']::-webkit-outer-spin-button,
+input[type='number']::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type='number'] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

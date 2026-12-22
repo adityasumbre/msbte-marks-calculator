@@ -1,0 +1,650 @@
+{
+  "id": "k-scheme:mechanical-engineering:sem-4",
+  "schemeId": "k-scheme",
+  "scheme": "K-Scheme",
+  "schemeShortName": "K",
+  "branchId": "mechanical-engineering",
+  "branch": "Mechanical Engineering",
+  "branchCode": "ME",
+  "programmeOfficialName": "ME - Diploma In Mechanical Engineering",
+  "semester": 4,
+  "semesterLabel": "Semester 4",
+  "pattern": "semester",
+  "academicYear": "2026-27",
+  "status": "complete",
+  "issues": [],
+  "totalCredits": 20,
+  "totalMaximumMarks": 900,
+  "officialTotals": {
+    "credits": 20,
+    "maximumMarks": 900
+  },
+  "source": {
+    "documentTitle": "MSBTE K-Scheme Curriculum - Mechanical Engineering (ME) - Semester 4",
+    "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+    "portalUrl": "https://econtent.msbte.edu.in/curriculum_search/",
+    "request": {
+      "scheme": "K",
+      "course_code": "ME"
+    },
+    "locator": "Official K-Scheme scheme table: Semester 4, ME",
+    "pages": [],
+    "verified": true,
+    "verifiedAt": "2026-12-16",
+    "verificationNote": "Parsed from the official MSBTE curriculum scheme table; subject component maxima, theory totals, credits and the semester total row were reconciled programmatically. No values were inferred."
+  },
+  "subjects": [
+    {
+      "id": "314301",
+      "title": "ENVIRONMENTAL EDUCATION AND SUSTAINABILITY",
+      "abbr": "EES",
+      "code": "314301",
+      "type": "VEC",
+      "credits": 2,
+      "totalMaximumMarks": 125,
+      "components": [
+        {
+          "id": "fa-th",
+          "key": "FA-TH",
+          "label": "Formative Assessment - Theory (FA-TH)",
+          "max": 30,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-th",
+          "key": "SA-TH",
+          "label": "Summative Assessment - Theory (SA-TH)",
+          "max": 70,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "theory-aggregate",
+          "type": "aggregate_min",
+          "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+          "components": [
+            "FA-TH",
+            "SA-TH"
+          ],
+          "min": 40
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Mechanical Engineering (ME) - Semester 4",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 4, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "313313",
+      "title": "THEORY OF MACHINES",
+      "abbr": "TOM",
+      "code": "313313",
+      "type": "DSC",
+      "credits": 3,
+      "totalMaximumMarks": 125,
+      "components": [
+        {
+          "id": "fa-th",
+          "key": "FA-TH",
+          "label": "Formative Assessment - Theory (FA-TH)",
+          "max": 30,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-th",
+          "key": "SA-TH",
+          "label": "Summative Assessment - Theory (SA-TH)",
+          "max": 70,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "theory-aggregate",
+          "type": "aggregate_min",
+          "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+          "components": [
+            "FA-TH",
+            "SA-TH"
+          ],
+          "min": 40
+        },
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Mechanical Engineering (ME) - Semester 4",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 4, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "313316",
+      "title": "METROLOGY AND MEASUREMENT",
+      "abbr": "MAM",
+      "code": "313316",
+      "type": "DSC",
+      "credits": 4,
+      "totalMaximumMarks": 175,
+      "components": [
+        {
+          "id": "fa-th",
+          "key": "FA-TH",
+          "label": "Formative Assessment - Theory (FA-TH)",
+          "max": 30,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-th",
+          "key": "SA-TH",
+          "label": "Summative Assessment - Theory (SA-TH)",
+          "max": 70,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "theory-aggregate",
+          "type": "aggregate_min",
+          "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+          "components": [
+            "FA-TH",
+            "SA-TH"
+          ],
+          "min": 40
+        },
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Mechanical Engineering (ME) - Semester 4",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 4, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "313317",
+      "title": "MECHANICAL ENGINEERING MATERIALS",
+      "abbr": "MEM",
+      "code": "313317",
+      "type": "DSC",
+      "credits": 3,
+      "totalMaximumMarks": 150,
+      "components": [
+        {
+          "id": "fa-th",
+          "key": "FA-TH",
+          "label": "Formative Assessment - Theory (FA-TH)",
+          "max": 30,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-th",
+          "key": "SA-TH",
+          "label": "Summative Assessment - Theory (SA-TH)",
+          "max": 70,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "theory-aggregate",
+          "type": "aggregate_min",
+          "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+          "components": [
+            "FA-TH",
+            "SA-TH"
+          ],
+          "min": 40
+        },
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Mechanical Engineering (ME) - Semester 4",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 4, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "314340",
+      "title": "PRODUCTION PROCESSES",
+      "abbr": "PPR",
+      "code": "314340",
+      "type": "DSC",
+      "credits": 3,
+      "totalMaximumMarks": 125,
+      "components": [
+        {
+          "id": "fa-th",
+          "key": "FA-TH",
+          "label": "Formative Assessment - Theory (FA-TH)",
+          "max": 30,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-th",
+          "key": "SA-TH",
+          "label": "Summative Assessment - Theory (SA-TH)",
+          "max": 70,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "theory-aggregate",
+          "type": "aggregate_min",
+          "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+          "components": [
+            "FA-TH",
+            "SA-TH"
+          ],
+          "min": 40
+        },
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Mechanical Engineering (ME) - Semester 4",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 4, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "314014",
+      "title": "ENTREPRENEURSHIP DEVELOPMENT AND STARTUPS",
+      "abbr": "EDS",
+      "code": "314014",
+      "type": "AEC",
+      "credits": 2,
+      "totalMaximumMarks": 100,
+      "components": [
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 50,
+          "min": 20,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 20
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Mechanical Engineering (ME) - Semester 4",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 4, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "314017",
+      "title": "BASICS OF MECHATRONICS",
+      "abbr": "BOM",
+      "code": "314017",
+      "type": "AEC",
+      "credits": 1,
+      "totalMaximumMarks": 50,
+      "components": [
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Mechanical Engineering (ME) - Semester 4",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 4, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "314018",
+      "title": "CNC PROGRAMMING",
+      "abbr": "CNC",
+      "code": "314018",
+      "type": "SEC",
+      "credits": 2,
+      "totalMaximumMarks": 50,
+      "components": [
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Mechanical Engineering (ME) - Semester 4",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 4, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    }
+  ],
+  "electiveGroups": []
+}

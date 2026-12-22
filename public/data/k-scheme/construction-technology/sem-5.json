@@ -1,0 +1,730 @@
+{
+  "id": "k-scheme:construction-technology:sem-5",
+  "schemeId": "k-scheme",
+  "scheme": "K-Scheme",
+  "schemeShortName": "K",
+  "branchId": "construction-technology",
+  "branch": "Construction Technology",
+  "branchCode": "CS",
+  "programmeOfficialName": "CS - Diploma In Construction Technology",
+  "semester": 5,
+  "semesterLabel": "Semester 5",
+  "pattern": "semester",
+  "academicYear": "2026-27",
+  "status": "complete",
+  "issues": [],
+  "totalCredits": 20,
+  "totalMaximumMarks": 900,
+  "officialTotals": {
+    "credits": 20,
+    "maximumMarks": 900
+  },
+  "source": {
+    "documentTitle": "MSBTE K-Scheme Curriculum - Construction Technology (CS) - Semester 5",
+    "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+    "portalUrl": "https://econtent.msbte.edu.in/curriculum_search/",
+    "request": {
+      "scheme": "K",
+      "course_code": "CS"
+    },
+    "locator": "Official K-Scheme scheme table: Semester 5, CS",
+    "pages": [],
+    "verified": true,
+    "verifiedAt": "2026-12-16",
+    "verificationNote": "Parsed from the official MSBTE curriculum scheme table; subject component maxima, theory totals, credits and the semester total row were reconciled programmatically. No values were inferred."
+  },
+  "subjects": [
+    {
+      "id": "315313",
+      "title": "THEORY OF STRUCTURE",
+      "abbr": "TOS",
+      "code": "315313",
+      "type": "DSC",
+      "credits": 3,
+      "totalMaximumMarks": 125,
+      "components": [
+        {
+          "id": "fa-th",
+          "key": "FA-TH",
+          "label": "Formative Assessment - Theory (FA-TH)",
+          "max": 30,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-th",
+          "key": "SA-TH",
+          "label": "Summative Assessment - Theory (SA-TH)",
+          "max": 70,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "theory-aggregate",
+          "type": "aggregate_min",
+          "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+          "components": [
+            "FA-TH",
+            "SA-TH"
+          ],
+          "min": 40
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Construction Technology (CS) - Semester 5",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 5, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "315314",
+      "title": "WATER RESOURCE ENGINEERING",
+      "abbr": "WRE",
+      "code": "315314",
+      "type": "DSC",
+      "credits": 2,
+      "totalMaximumMarks": 175,
+      "components": [
+        {
+          "id": "fa-th",
+          "key": "FA-TH",
+          "label": "Formative Assessment - Theory (FA-TH)",
+          "max": 30,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-th",
+          "key": "SA-TH",
+          "label": "Summative Assessment - Theory (SA-TH)",
+          "max": 70,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 50,
+          "min": 20,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "theory-aggregate",
+          "type": "aggregate_min",
+          "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+          "components": [
+            "FA-TH",
+            "SA-TH"
+          ],
+          "min": 40
+        },
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 20
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Construction Technology (CS) - Semester 5",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 5, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "315315",
+      "title": "EMERGING TRENDS IN CIVIL ENGINEERING",
+      "abbr": "ETC",
+      "code": "315315",
+      "type": "DSC",
+      "credits": 1,
+      "totalMaximumMarks": 100,
+      "components": [
+        {
+          "id": "fa-th",
+          "key": "FA-TH",
+          "label": "Formative Assessment - Theory (FA-TH)",
+          "max": 30,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-th",
+          "key": "SA-TH",
+          "label": "Summative Assessment - Theory (SA-TH)",
+          "max": 70,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "theory-aggregate",
+          "type": "aggregate_min",
+          "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+          "components": [
+            "FA-TH",
+            "SA-TH"
+          ],
+          "min": 40
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Construction Technology (CS) - Semester 5",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 5, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "315002",
+      "title": "ENTREPRENEURSHIP DEVELOPMENT AND STARTUPS",
+      "abbr": "ENDS",
+      "code": "315002",
+      "type": "AEC",
+      "credits": 1,
+      "totalMaximumMarks": 75,
+      "components": [
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 50,
+          "min": 20,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 20
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Construction Technology (CS) - Semester 5",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 5, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "315003",
+      "title": "SEMINAR AND PROJECT INITIATION COURSE",
+      "abbr": "SPI",
+      "code": "315003",
+      "type": "AEC",
+      "credits": 1,
+      "totalMaximumMarks": 75,
+      "components": [
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Construction Technology (CS) - Semester 5",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 5, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "315004",
+      "title": "INTERNSHIP(12 WEEKS)",
+      "abbr": "ITR",
+      "code": "315004",
+      "type": "INP",
+      "credits": 10,
+      "totalMaximumMarks": 200,
+      "components": [
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 100,
+          "min": 40,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 100,
+          "min": 40,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 40
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 40
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Construction Technology (CS) - Semester 5",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 5, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    }
+  ],
+  "electiveGroups": [
+    {
+      "id": "group-1",
+      "label": "Elective 1",
+      "officialLabel": "ELECTIVE COURSE-I (Any - One )",
+      "choose": 1,
+      "options": [
+        {
+          "id": "315316",
+          "title": "ENERGY CONSERVATION & GREEN BUILDING",
+          "abbr": "ECG",
+          "code": "315316",
+          "type": "DSE",
+          "credits": 2,
+          "totalMaximumMarks": 150,
+          "components": [
+            {
+              "id": "fa-th",
+              "key": "FA-TH",
+              "label": "Formative Assessment - Theory (FA-TH)",
+              "max": 30,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-th",
+              "key": "SA-TH",
+              "label": "Summative Assessment - Theory (SA-TH)",
+              "max": 70,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "fa-pr",
+              "key": "FA-PR",
+              "label": "Formative Assessment - Practical (FA-PR)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-pr",
+              "key": "SA-PR",
+              "label": "Summative Assessment - Practical (SA-PR)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            }
+          ],
+          "passRules": [
+            {
+              "id": "theory-aggregate",
+              "type": "aggregate_min",
+              "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+              "components": [
+                "FA-TH",
+                "SA-TH"
+              ],
+              "min": 40
+            },
+            {
+              "id": "fa-pr-min",
+              "type": "component_min",
+              "label": "FA-PR minimum",
+              "components": [
+                "FA-PR"
+              ],
+              "min": 10
+            },
+            {
+              "id": "sa-pr-min",
+              "type": "component_min",
+              "label": "SA-PR minimum",
+              "components": [
+                "SA-PR"
+              ],
+              "min": 10
+            }
+          ],
+          "source": {
+            "documentTitle": "MSBTE K-Scheme Curriculum - Construction Technology (CS) - Semester 5",
+            "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+            "locator": "Official scheme table - Semester 5, Sr. No.",
+            "pages": [],
+            "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+            "verified": true,
+            "retrievedAt": "2026-12-16"
+          }
+        },
+        {
+          "id": "315317",
+          "title": "PRECAST & PRESTRESSED CONCRETE STRUCTURES",
+          "abbr": "PPC",
+          "code": "315317",
+          "type": "DSE",
+          "credits": 2,
+          "totalMaximumMarks": 150,
+          "components": [
+            {
+              "id": "fa-th",
+              "key": "FA-TH",
+              "label": "Formative Assessment - Theory (FA-TH)",
+              "max": 30,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-th",
+              "key": "SA-TH",
+              "label": "Summative Assessment - Theory (SA-TH)",
+              "max": 70,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "fa-pr",
+              "key": "FA-PR",
+              "label": "Formative Assessment - Practical (FA-PR)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-pr",
+              "key": "SA-PR",
+              "label": "Summative Assessment - Practical (SA-PR)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            }
+          ],
+          "passRules": [
+            {
+              "id": "theory-aggregate",
+              "type": "aggregate_min",
+              "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+              "components": [
+                "FA-TH",
+                "SA-TH"
+              ],
+              "min": 40
+            },
+            {
+              "id": "fa-pr-min",
+              "type": "component_min",
+              "label": "FA-PR minimum",
+              "components": [
+                "FA-PR"
+              ],
+              "min": 10
+            },
+            {
+              "id": "sa-pr-min",
+              "type": "component_min",
+              "label": "SA-PR minimum",
+              "components": [
+                "SA-PR"
+              ],
+              "min": 10
+            }
+          ],
+          "source": {
+            "documentTitle": "MSBTE K-Scheme Curriculum - Construction Technology (CS) - Semester 5",
+            "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+            "locator": "Official scheme table - Semester 5, Sr. No.",
+            "pages": [],
+            "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+            "verified": true,
+            "retrievedAt": "2026-12-16"
+          }
+        },
+        {
+          "id": "315318",
+          "title": "ROAD TRAFFIC ENGINEERING",
+          "abbr": "TEN",
+          "code": "315318",
+          "type": "DSE",
+          "credits": 2,
+          "totalMaximumMarks": 150,
+          "components": [
+            {
+              "id": "fa-th",
+              "key": "FA-TH",
+              "label": "Formative Assessment - Theory (FA-TH)",
+              "max": 30,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-th",
+              "key": "SA-TH",
+              "label": "Summative Assessment - Theory (SA-TH)",
+              "max": 70,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "fa-pr",
+              "key": "FA-PR",
+              "label": "Formative Assessment - Practical (FA-PR)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-pr",
+              "key": "SA-PR",
+              "label": "Summative Assessment - Practical (SA-PR)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            }
+          ],
+          "passRules": [
+            {
+              "id": "theory-aggregate",
+              "type": "aggregate_min",
+              "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+              "components": [
+                "FA-TH",
+                "SA-TH"
+              ],
+              "min": 40
+            },
+            {
+              "id": "fa-pr-min",
+              "type": "component_min",
+              "label": "FA-PR minimum",
+              "components": [
+                "FA-PR"
+              ],
+              "min": 10
+            },
+            {
+              "id": "sa-pr-min",
+              "type": "component_min",
+              "label": "SA-PR minimum",
+              "components": [
+                "SA-PR"
+              ],
+              "min": 10
+            }
+          ],
+          "source": {
+            "documentTitle": "MSBTE K-Scheme Curriculum - Construction Technology (CS) - Semester 5",
+            "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+            "locator": "Official scheme table - Semester 5, Sr. No.",
+            "pages": [],
+            "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+            "verified": true,
+            "retrievedAt": "2026-12-16"
+          }
+        }
+      ]
+    }
+  ]
+}

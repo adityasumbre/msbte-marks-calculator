@@ -1,0 +1,579 @@
+{
+  "id": "k-scheme:architecture-and-interior-design:sem-3",
+  "schemeId": "k-scheme",
+  "scheme": "K-Scheme",
+  "schemeShortName": "K",
+  "branchId": "architecture-and-interior-design",
+  "branch": "Architecture and Interior Design",
+  "branchCode": "AD",
+  "programmeOfficialName": "AD - Diploma In Architecture and Interior Design",
+  "semester": 3,
+  "semesterLabel": "Semester 3",
+  "pattern": "semester",
+  "academicYear": "2026-27",
+  "status": "complete",
+  "issues": [],
+  "totalCredits": 20,
+  "totalMaximumMarks": 850,
+  "officialTotals": {
+    "credits": 20,
+    "maximumMarks": 850
+  },
+  "source": {
+    "documentTitle": "MSBTE K-Scheme Curriculum - Architecture and Interior Design (AD) - Semester 3",
+    "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+    "portalUrl": "https://econtent.msbte.edu.in/curriculum_search/",
+    "request": {
+      "scheme": "K",
+      "course_code": "AD"
+    },
+    "locator": "Official K-Scheme scheme table: Semester 3, AD",
+    "pages": [],
+    "verified": true,
+    "verifiedAt": "2026-12-16",
+    "verificationNote": "Parsed from the official MSBTE curriculum scheme table; subject component maxima, theory totals, credits and the semester total row were reconciled programmatically. No values were inferred."
+  },
+  "subjects": [
+    {
+      "id": "323301",
+      "title": "BUILDING SERVICES",
+      "abbr": "BSE",
+      "code": "323301",
+      "type": "DSC",
+      "credits": 3,
+      "totalMaximumMarks": 150,
+      "components": [
+        {
+          "id": "fa-th",
+          "key": "FA-TH",
+          "label": "Formative Assessment - Theory (FA-TH)",
+          "max": 30,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-th",
+          "key": "SA-TH",
+          "label": "Summative Assessment - Theory (SA-TH)",
+          "max": 70,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "theory-aggregate",
+          "type": "aggregate_min",
+          "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+          "components": [
+            "FA-TH",
+            "SA-TH"
+          ],
+          "min": 40
+        },
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Architecture and Interior Design (AD) - Semester 3",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 3, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "323302",
+      "title": "THEORY OF STRUCTURE",
+      "abbr": "TOS",
+      "code": "323302",
+      "type": "DSC",
+      "credits": 3,
+      "totalMaximumMarks": 150,
+      "components": [
+        {
+          "id": "fa-th",
+          "key": "FA-TH",
+          "label": "Formative Assessment - Theory (FA-TH)",
+          "max": 30,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-th",
+          "key": "SA-TH",
+          "label": "Summative Assessment - Theory (SA-TH)",
+          "max": 70,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "theory-aggregate",
+          "type": "aggregate_min",
+          "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+          "components": [
+            "FA-TH",
+            "SA-TH"
+          ],
+          "min": 40
+        },
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Architecture and Interior Design (AD) - Semester 3",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 3, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "323303",
+      "title": "BASIC SURVEYING ( ARCHITECTURE)",
+      "abbr": "BSU",
+      "code": "323303",
+      "type": "SEC",
+      "credits": 4,
+      "totalMaximumMarks": 150,
+      "components": [
+        {
+          "id": "fa-th",
+          "key": "FA-TH",
+          "label": "Formative Assessment - Theory (FA-TH)",
+          "max": 30,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-th",
+          "key": "SA-TH",
+          "label": "Summative Assessment - Theory (SA-TH)",
+          "max": 70,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "theory-aggregate",
+          "type": "aggregate_min",
+          "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+          "components": [
+            "FA-TH",
+            "SA-TH"
+          ],
+          "min": 40
+        },
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Architecture and Interior Design (AD) - Semester 3",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 3, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "323304",
+      "title": "BUILDING CONSTRUCTION",
+      "abbr": "BCT",
+      "code": "323304",
+      "type": "DSC",
+      "credits": 4,
+      "totalMaximumMarks": 150,
+      "components": [
+        {
+          "id": "fa-th",
+          "key": "FA-TH",
+          "label": "Formative Assessment - Theory (FA-TH)",
+          "max": 30,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-th",
+          "key": "SA-TH",
+          "label": "Summative Assessment - Theory (SA-TH)",
+          "max": 70,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "theory-aggregate",
+          "type": "aggregate_min",
+          "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+          "components": [
+            "FA-TH",
+            "SA-TH"
+          ],
+          "min": 40
+        },
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Architecture and Interior Design (AD) - Semester 3",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 3, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "313002",
+      "title": "ESSENCE OF INDIAN CONSTITUTION",
+      "abbr": "EIC",
+      "code": "313002",
+      "type": "VEC",
+      "credits": 1,
+      "totalMaximumMarks": 50,
+      "components": [
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 50,
+          "min": 20,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 20
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Architecture and Interior Design (AD) - Semester 3",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 3, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "323001",
+      "title": "ARCHITECTURAL DESIGN - I",
+      "abbr": "ADE",
+      "code": "323001",
+      "type": "DSC",
+      "credits": 4,
+      "totalMaximumMarks": 150,
+      "components": [
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 50,
+          "min": 20,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 50,
+          "min": 20,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 50,
+          "min": 20,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 20
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 20
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 20
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Architecture and Interior Design (AD) - Semester 3",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 3, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "323002",
+      "title": "COMPUTER AIDED DRAWING - I",
+      "abbr": "CAD",
+      "code": "323002",
+      "type": "SEC",
+      "credits": 1,
+      "totalMaximumMarks": 50,
+      "components": [
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Architecture and Interior Design (AD) - Semester 3",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 3, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    }
+  ],
+  "electiveGroups": []
+}

@@ -1,0 +1,771 @@
+{
+  "id": "k-scheme:fashion-and-clothing-technology:sem-5",
+  "schemeId": "k-scheme",
+  "scheme": "K-Scheme",
+  "schemeShortName": "K",
+  "branchId": "fashion-and-clothing-technology",
+  "branch": "Fashion & Clothing Technology",
+  "branchCode": "DC",
+  "programmeOfficialName": "DC - Diploma In Fashion & Clothing Technology",
+  "semester": 5,
+  "semesterLabel": "Semester 5",
+  "pattern": "semester",
+  "academicYear": "2026-27",
+  "status": "complete",
+  "issues": [],
+  "totalCredits": 20,
+  "totalMaximumMarks": 850,
+  "officialTotals": {
+    "credits": 20,
+    "maximumMarks": 850
+  },
+  "source": {
+    "documentTitle": "MSBTE K-Scheme Curriculum - Fashion & Clothing Technology (DC) - Semester 5",
+    "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+    "portalUrl": "https://econtent.msbte.edu.in/curriculum_search/",
+    "request": {
+      "scheme": "K",
+      "course_code": "DC"
+    },
+    "locator": "Official K-Scheme scheme table: Semester 5, DC",
+    "pages": [],
+    "verified": true,
+    "verifiedAt": "2026-12-16",
+    "verificationNote": "Parsed from the official MSBTE curriculum scheme table; subject component maxima, theory totals, credits and the semester total row were reconciled programmatically. No values were inferred."
+  },
+  "subjects": [
+    {
+      "id": "315301",
+      "title": "©MANAGEMENT",
+      "abbr": "MAN",
+      "code": "315301",
+      "type": "AEC",
+      "credits": 2,
+      "totalMaximumMarks": 125,
+      "components": [
+        {
+          "id": "fa-th",
+          "key": "FA-TH",
+          "label": "Formative Assessment - Theory (FA-TH)",
+          "max": 30,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-th",
+          "key": "SA-TH",
+          "label": "Summative Assessment - Theory (SA-TH)",
+          "max": 70,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "theory-aggregate",
+          "type": "aggregate_min",
+          "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+          "components": [
+            "FA-TH",
+            "SA-TH"
+          ],
+          "min": 40
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Fashion & Clothing Technology (DC) - Semester 5",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 5, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "315385",
+      "title": "©APPAREL MERCHANDISING",
+      "abbr": "AMD",
+      "code": "315385",
+      "type": "DSC",
+      "credits": 3,
+      "totalMaximumMarks": 125,
+      "components": [
+        {
+          "id": "fa-th",
+          "key": "FA-TH",
+          "label": "Formative Assessment - Theory (FA-TH)",
+          "max": 30,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-th",
+          "key": "SA-TH",
+          "label": "Summative Assessment - Theory (SA-TH)",
+          "max": 70,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "theory-aggregate",
+          "type": "aggregate_min",
+          "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+          "components": [
+            "FA-TH",
+            "SA-TH"
+          ],
+          "min": 40
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Fashion & Clothing Technology (DC) - Semester 5",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 5, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "315386",
+      "title": "©PRODUCTION MANAGEMENT IN GARMENT INDUSTRY",
+      "abbr": "PMG",
+      "code": "315386",
+      "type": "DSC",
+      "credits": 2,
+      "totalMaximumMarks": 125,
+      "components": [
+        {
+          "id": "fa-th",
+          "key": "FA-TH",
+          "label": "Formative Assessment - Theory (FA-TH)",
+          "max": 30,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-th",
+          "key": "SA-TH",
+          "label": "Summative Assessment - Theory (SA-TH)",
+          "max": 70,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "theory-aggregate",
+          "type": "aggregate_min",
+          "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+          "components": [
+            "FA-TH",
+            "SA-TH"
+          ],
+          "min": 40
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Fashion & Clothing Technology (DC) - Semester 5",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 5, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "314014",
+      "title": "©ENTREPRENEURSHIP DEVELOPMENT AND STARTUPS",
+      "abbr": "EDS",
+      "code": "314014",
+      "type": "AEC",
+      "credits": 2,
+      "totalMaximumMarks": 100,
+      "components": [
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 50,
+          "min": 20,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 20
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Fashion & Clothing Technology (DC) - Semester 5",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 5, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "315014",
+      "title": "©FASHION COMMUNICATION",
+      "abbr": "FCO",
+      "code": "315014",
+      "type": "DSC",
+      "credits": 3,
+      "totalMaximumMarks": 75,
+      "components": [
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Fashion & Clothing Technology (DC) - Semester 5",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 5, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "315015",
+      "title": "©DESIGN AND MANUFACTURING OF MEN’S & KID'S WEAR",
+      "abbr": "DMK",
+      "code": "315015",
+      "type": "DSC",
+      "credits": 3,
+      "totalMaximumMarks": 125,
+      "components": [
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 50,
+          "min": 20,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 50,
+          "min": 20,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 20
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 20
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Fashion & Clothing Technology (DC) - Semester 5",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 5, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "315016",
+      "title": "©FASHION DESIGN AND PRESENTATION",
+      "abbr": "FDP",
+      "code": "315016",
+      "type": "DSC",
+      "credits": 2,
+      "totalMaximumMarks": 50,
+      "components": [
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Fashion & Clothing Technology (DC) - Semester 5",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 5, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    }
+  ],
+  "electiveGroups": [
+    {
+      "id": "group-1",
+      "label": "Elective 2",
+      "officialLabel": "Elective-II (Any - One )",
+      "choose": 1,
+      "options": [
+        {
+          "id": "315387",
+          "title": "TECHNICAL TEXTILE",
+          "abbr": "NTE",
+          "code": "315387",
+          "type": "DSE",
+          "credits": 3,
+          "totalMaximumMarks": 125,
+          "components": [
+            {
+              "id": "fa-th",
+              "key": "FA-TH",
+              "label": "Formative Assessment - Theory (FA-TH)",
+              "max": 30,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-th",
+              "key": "SA-TH",
+              "label": "Summative Assessment - Theory (SA-TH)",
+              "max": 70,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "sla",
+              "key": "SLA",
+              "label": "Self Learning Assessment (SLA)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            }
+          ],
+          "passRules": [
+            {
+              "id": "theory-aggregate",
+              "type": "aggregate_min",
+              "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+              "components": [
+                "FA-TH",
+                "SA-TH"
+              ],
+              "min": 40
+            },
+            {
+              "id": "sla-min",
+              "type": "component_min",
+              "label": "SLA minimum",
+              "components": [
+                "SLA"
+              ],
+              "min": 10
+            }
+          ],
+          "source": {
+            "documentTitle": "MSBTE K-Scheme Curriculum - Fashion & Clothing Technology (DC) - Semester 5",
+            "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+            "locator": "Official scheme table - Semester 5, Sr. No.",
+            "pages": [],
+            "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+            "verified": true,
+            "retrievedAt": "2026-12-16"
+          }
+        },
+        {
+          "id": "315388",
+          "title": "BOUTIQUE MANAGEMENT",
+          "abbr": "BQM",
+          "code": "315388",
+          "type": "DSE",
+          "credits": 3,
+          "totalMaximumMarks": 125,
+          "components": [
+            {
+              "id": "fa-th",
+              "key": "FA-TH",
+              "label": "Formative Assessment - Theory (FA-TH)",
+              "max": 30,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-th",
+              "key": "SA-TH",
+              "label": "Summative Assessment - Theory (SA-TH)",
+              "max": 70,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "sla",
+              "key": "SLA",
+              "label": "Self Learning Assessment (SLA)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            }
+          ],
+          "passRules": [
+            {
+              "id": "theory-aggregate",
+              "type": "aggregate_min",
+              "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+              "components": [
+                "FA-TH",
+                "SA-TH"
+              ],
+              "min": 40
+            },
+            {
+              "id": "sla-min",
+              "type": "component_min",
+              "label": "SLA minimum",
+              "components": [
+                "SLA"
+              ],
+              "min": 10
+            }
+          ],
+          "source": {
+            "documentTitle": "MSBTE K-Scheme Curriculum - Fashion & Clothing Technology (DC) - Semester 5",
+            "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+            "locator": "Official scheme table - Semester 5, Sr. No.",
+            "pages": [],
+            "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+            "verified": true,
+            "retrievedAt": "2026-12-16"
+          }
+        },
+        {
+          "id": "315389",
+          "title": "TEXTILE EXPORT AND DOCUMENTATION",
+          "abbr": "GED",
+          "code": "315389",
+          "type": "DSE",
+          "credits": 3,
+          "totalMaximumMarks": 125,
+          "components": [
+            {
+              "id": "fa-th",
+              "key": "FA-TH",
+              "label": "Formative Assessment - Theory (FA-TH)",
+              "max": 30,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-th",
+              "key": "SA-TH",
+              "label": "Summative Assessment - Theory (SA-TH)",
+              "max": 70,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "sla",
+              "key": "SLA",
+              "label": "Self Learning Assessment (SLA)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            }
+          ],
+          "passRules": [
+            {
+              "id": "theory-aggregate",
+              "type": "aggregate_min",
+              "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+              "components": [
+                "FA-TH",
+                "SA-TH"
+              ],
+              "min": 40
+            },
+            {
+              "id": "sla-min",
+              "type": "component_min",
+              "label": "SLA minimum",
+              "components": [
+                "SLA"
+              ],
+              "min": 10
+            }
+          ],
+          "source": {
+            "documentTitle": "MSBTE K-Scheme Curriculum - Fashion & Clothing Technology (DC) - Semester 5",
+            "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+            "locator": "Official scheme table - Semester 5, Sr. No.",
+            "pages": [],
+            "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+            "verified": true,
+            "retrievedAt": "2026-12-16"
+          }
+        }
+      ]
+    }
+  ]
+}

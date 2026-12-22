@@ -1,0 +1,40 @@
+{
+  "name": "msbte-marks-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline-ready MSBTE marks calculator with verified K-Scheme and F-Scheme curriculum datasets, What Do I Need mode, PDF/image export, aggregate results and English/Marathi UI.",
+  "scripts": {
+    "dev": "next dev",
+    "validate-data": "tsx scripts/validate-data.ts",
+    "generate:seo": "tsx scripts/generate-sitemap.ts",
+    "build": "npm run validate-data && npm run generate:seo && next build && node scripts/fix-static-export.mjs && node scripts/build-sw.mjs",
+    "preview": "npx serve out",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "html-to-image": "^1.11.13",
+    "jspdf": "^4.2.1",
+    "lucide-react": "^1.93.0",
+    "next": "16.5.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "ajv": "^8.20.0",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.35",
+    "serve": "^14.2.5",
+    "tailwindcss": "^3.4.19",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

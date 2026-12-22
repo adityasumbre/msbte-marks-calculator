@@ -1,0 +1,825 @@
+{
+  "id": "k-scheme:architecture:sem-4",
+  "schemeId": "k-scheme",
+  "scheme": "K-Scheme",
+  "schemeShortName": "K",
+  "branchId": "architecture",
+  "branch": "Architecture",
+  "branchCode": "AT",
+  "programmeOfficialName": "AT - Diploma In Architecture",
+  "semester": 4,
+  "semesterLabel": "Semester 4",
+  "pattern": "semester",
+  "academicYear": "2026-27",
+  "status": "complete",
+  "issues": [],
+  "totalCredits": 20,
+  "totalMaximumMarks": 875,
+  "officialTotals": {
+    "credits": 20,
+    "maximumMarks": 875
+  },
+  "source": {
+    "documentTitle": "MSBTE K-Scheme Curriculum - Architecture (AT) - Semester 4",
+    "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+    "portalUrl": "https://econtent.msbte.edu.in/curriculum_search/",
+    "request": {
+      "scheme": "K",
+      "course_code": "AT"
+    },
+    "locator": "Official K-Scheme scheme table: Semester 4, AT",
+    "pages": [],
+    "verified": true,
+    "verifiedAt": "2026-12-16",
+    "verificationNote": "Parsed from the official MSBTE curriculum scheme table; subject component maxima, theory totals, credits and the semester total row were reconciled programmatically. No values were inferred."
+  },
+  "subjects": [
+    {
+      "id": "314301",
+      "title": "ENVIRONMENTAL EDUCATION AND SUSTAINABILITY",
+      "abbr": "EES",
+      "code": "314301",
+      "type": "VEC",
+      "credits": 2,
+      "totalMaximumMarks": 125,
+      "components": [
+        {
+          "id": "fa-th",
+          "key": "FA-TH",
+          "label": "Formative Assessment - Theory (FA-TH)",
+          "max": 30,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-th",
+          "key": "SA-TH",
+          "label": "Summative Assessment - Theory (SA-TH)",
+          "max": 70,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "theory-aggregate",
+          "type": "aggregate_min",
+          "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+          "components": [
+            "FA-TH",
+            "SA-TH"
+          ],
+          "min": 40
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Architecture (AT) - Semester 4",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 4, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "324301",
+      "title": "ESTIMATING & COSTING",
+      "abbr": "EST",
+      "code": "324301",
+      "type": "VEC",
+      "credits": 3,
+      "totalMaximumMarks": 125,
+      "components": [
+        {
+          "id": "fa-th",
+          "key": "FA-TH",
+          "label": "Formative Assessment - Theory (FA-TH)",
+          "max": 30,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-th",
+          "key": "SA-TH",
+          "label": "Summative Assessment - Theory (SA-TH)",
+          "max": 70,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "theory-aggregate",
+          "type": "aggregate_min",
+          "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+          "components": [
+            "FA-TH",
+            "SA-TH"
+          ],
+          "min": 40
+        },
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Architecture (AT) - Semester 4",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 4, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "324302",
+      "title": "BUILDING CONSTRUCTION & TECHNOLOGY",
+      "abbr": "BTE",
+      "code": "324302",
+      "type": "DSC",
+      "credits": 3,
+      "totalMaximumMarks": 150,
+      "components": [
+        {
+          "id": "fa-th",
+          "key": "FA-TH",
+          "label": "Formative Assessment - Theory (FA-TH)",
+          "max": 30,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-th",
+          "key": "SA-TH",
+          "label": "Summative Assessment - Theory (SA-TH)",
+          "max": 70,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "theory-aggregate",
+          "type": "aggregate_min",
+          "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+          "components": [
+            "FA-TH",
+            "SA-TH"
+          ],
+          "min": 40
+        },
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Architecture (AT) - Semester 4",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 4, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "324001",
+      "title": "ARCHITECTURAL DESIGN - II",
+      "abbr": "ADE",
+      "code": "324001",
+      "type": "DSC",
+      "credits": 4,
+      "totalMaximumMarks": 125,
+      "components": [
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 50,
+          "min": 20,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 50,
+          "min": 20,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 20
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 20
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Architecture (AT) - Semester 4",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 4, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "324002",
+      "title": "COMPUTER AIDED DRAWING-II",
+      "abbr": "CAD",
+      "code": "324002",
+      "type": "SEC",
+      "credits": 2,
+      "totalMaximumMarks": 50,
+      "components": [
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Architecture (AT) - Semester 4",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 4, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "324003",
+      "title": "WORKING DRAWING",
+      "abbr": "WDR",
+      "code": "324003",
+      "type": "DSC",
+      "credits": 3,
+      "totalMaximumMarks": 125,
+      "components": [
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 50,
+          "min": 20,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 50,
+          "min": 20,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 20
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 20
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Architecture (AT) - Semester 4",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 4, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    }
+  ],
+  "electiveGroups": [
+    {
+      "id": "group-1",
+      "label": "Elective 1",
+      "officialLabel": "Elective I (Any - Three )",
+      "choose": 1,
+      "options": [
+        {
+          "id": "324303",
+          "title": "DISASTER MANAGEMENT",
+          "abbr": "DIM",
+          "code": "324303",
+          "type": "DSE",
+          "credits": 3,
+          "totalMaximumMarks": 175,
+          "components": [
+            {
+              "id": "fa-th",
+              "key": "FA-TH",
+              "label": "Formative Assessment - Theory (FA-TH)",
+              "max": 30,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-th",
+              "key": "SA-TH",
+              "label": "Summative Assessment - Theory (SA-TH)",
+              "max": 70,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "fa-pr",
+              "key": "FA-PR",
+              "label": "Formative Assessment - Practical (FA-PR)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-pr",
+              "key": "SA-PR",
+              "label": "Summative Assessment - Practical (SA-PR)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            },
+            {
+              "id": "sla",
+              "key": "SLA",
+              "label": "Self Learning Assessment (SLA)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            }
+          ],
+          "passRules": [
+            {
+              "id": "theory-aggregate",
+              "type": "aggregate_min",
+              "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+              "components": [
+                "FA-TH",
+                "SA-TH"
+              ],
+              "min": 40
+            },
+            {
+              "id": "fa-pr-min",
+              "type": "component_min",
+              "label": "FA-PR minimum",
+              "components": [
+                "FA-PR"
+              ],
+              "min": 10
+            },
+            {
+              "id": "sa-pr-min",
+              "type": "component_min",
+              "label": "SA-PR minimum",
+              "components": [
+                "SA-PR"
+              ],
+              "min": 10
+            },
+            {
+              "id": "sla-min",
+              "type": "component_min",
+              "label": "SLA minimum",
+              "components": [
+                "SLA"
+              ],
+              "min": 10
+            }
+          ],
+          "source": {
+            "documentTitle": "MSBTE K-Scheme Curriculum - Architecture (AT) - Semester 4",
+            "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+            "locator": "Official scheme table - Semester 4, Sr. No.",
+            "pages": [],
+            "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+            "verified": true,
+            "retrievedAt": "2026-12-16"
+          }
+        },
+        {
+          "id": "324304",
+          "title": "HOUSING",
+          "abbr": "HSG",
+          "code": "324304",
+          "type": "DSE",
+          "credits": 3,
+          "totalMaximumMarks": 175,
+          "components": [
+            {
+              "id": "fa-th",
+              "key": "FA-TH",
+              "label": "Formative Assessment - Theory (FA-TH)",
+              "max": 30,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-th",
+              "key": "SA-TH",
+              "label": "Summative Assessment - Theory (SA-TH)",
+              "max": 70,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "fa-pr",
+              "key": "FA-PR",
+              "label": "Formative Assessment - Practical (FA-PR)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-pr",
+              "key": "SA-PR",
+              "label": "Summative Assessment - Practical (SA-PR)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            },
+            {
+              "id": "sla",
+              "key": "SLA",
+              "label": "Self Learning Assessment (SLA)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            }
+          ],
+          "passRules": [
+            {
+              "id": "theory-aggregate",
+              "type": "aggregate_min",
+              "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+              "components": [
+                "FA-TH",
+                "SA-TH"
+              ],
+              "min": 40
+            },
+            {
+              "id": "fa-pr-min",
+              "type": "component_min",
+              "label": "FA-PR minimum",
+              "components": [
+                "FA-PR"
+              ],
+              "min": 10
+            },
+            {
+              "id": "sa-pr-min",
+              "type": "component_min",
+              "label": "SA-PR minimum",
+              "components": [
+                "SA-PR"
+              ],
+              "min": 10
+            },
+            {
+              "id": "sla-min",
+              "type": "component_min",
+              "label": "SLA minimum",
+              "components": [
+                "SLA"
+              ],
+              "min": 10
+            }
+          ],
+          "source": {
+            "documentTitle": "MSBTE K-Scheme Curriculum - Architecture (AT) - Semester 4",
+            "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+            "locator": "Official scheme table - Semester 4, Sr. No.",
+            "pages": [],
+            "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+            "verified": true,
+            "retrievedAt": "2026-12-16"
+          }
+        },
+        {
+          "id": "324305",
+          "title": "LANDSCAPE DESIGN",
+          "abbr": "LSD",
+          "code": "324305",
+          "type": "DSE",
+          "credits": 3,
+          "totalMaximumMarks": 175,
+          "components": [
+            {
+              "id": "fa-th",
+              "key": "FA-TH",
+              "label": "Formative Assessment - Theory (FA-TH)",
+              "max": 30,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-th",
+              "key": "SA-TH",
+              "label": "Summative Assessment - Theory (SA-TH)",
+              "max": 70,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "fa-pr",
+              "key": "FA-PR",
+              "label": "Formative Assessment - Practical (FA-PR)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-pr",
+              "key": "SA-PR",
+              "label": "Summative Assessment - Practical (SA-PR)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            },
+            {
+              "id": "sla",
+              "key": "SLA",
+              "label": "Self Learning Assessment (SLA)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            }
+          ],
+          "passRules": [
+            {
+              "id": "theory-aggregate",
+              "type": "aggregate_min",
+              "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+              "components": [
+                "FA-TH",
+                "SA-TH"
+              ],
+              "min": 40
+            },
+            {
+              "id": "fa-pr-min",
+              "type": "component_min",
+              "label": "FA-PR minimum",
+              "components": [
+                "FA-PR"
+              ],
+              "min": 10
+            },
+            {
+              "id": "sa-pr-min",
+              "type": "component_min",
+              "label": "SA-PR minimum",
+              "components": [
+                "SA-PR"
+              ],
+              "min": 10
+            },
+            {
+              "id": "sla-min",
+              "type": "component_min",
+              "label": "SLA minimum",
+              "components": [
+                "SLA"
+              ],
+              "min": 10
+            }
+          ],
+          "source": {
+            "documentTitle": "MSBTE K-Scheme Curriculum - Architecture (AT) - Semester 4",
+            "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+            "locator": "Official scheme table - Semester 4, Sr. No.",
+            "pages": [],
+            "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+            "verified": true,
+            "retrievedAt": "2026-12-16"
+          }
+        }
+      ]
+    }
+  ]
+}

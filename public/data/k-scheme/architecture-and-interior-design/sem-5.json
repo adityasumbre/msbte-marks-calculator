@@ -1,0 +1,757 @@
+{
+  "id": "k-scheme:architecture-and-interior-design:sem-5",
+  "schemeId": "k-scheme",
+  "scheme": "K-Scheme",
+  "schemeShortName": "K",
+  "branchId": "architecture-and-interior-design",
+  "branch": "Architecture and Interior Design",
+  "branchCode": "AD",
+  "programmeOfficialName": "AD - Diploma In Architecture and Interior Design",
+  "semester": 5,
+  "semesterLabel": "Semester 5",
+  "pattern": "semester",
+  "academicYear": "2026-27",
+  "status": "complete",
+  "issues": [],
+  "totalCredits": 20,
+  "totalMaximumMarks": 800,
+  "officialTotals": {
+    "credits": 20,
+    "maximumMarks": 800
+  },
+  "source": {
+    "documentTitle": "MSBTE K-Scheme Curriculum - Architecture and Interior Design (AD) - Semester 5",
+    "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+    "portalUrl": "https://econtent.msbte.edu.in/curriculum_search/",
+    "request": {
+      "scheme": "K",
+      "course_code": "AD"
+    },
+    "locator": "Official K-Scheme scheme table: Semester 5, AD",
+    "pages": [],
+    "verified": true,
+    "verifiedAt": "2026-12-16",
+    "verificationNote": "Parsed from the official MSBTE curriculum scheme table; subject component maxima, theory totals, credits and the semester total row were reconciled programmatically. No values were inferred."
+  },
+  "subjects": [
+    {
+      "id": "315301",
+      "title": "MANAGEMENT",
+      "abbr": "MAN",
+      "code": "315301",
+      "type": "AEC",
+      "credits": 2,
+      "totalMaximumMarks": 125,
+      "components": [
+        {
+          "id": "fa-th",
+          "key": "FA-TH",
+          "label": "Formative Assessment - Theory (FA-TH)",
+          "max": 30,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-th",
+          "key": "SA-TH",
+          "label": "Summative Assessment - Theory (SA-TH)",
+          "max": 70,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "theory-aggregate",
+          "type": "aggregate_min",
+          "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+          "components": [
+            "FA-TH",
+            "SA-TH"
+          ],
+          "min": 40
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Architecture and Interior Design (AD) - Semester 5",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 5, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "325301",
+      "title": "PROFESSIONAL PRACTICE & BUILDING BYELAWS",
+      "abbr": "PP",
+      "code": "325301",
+      "type": "DSC",
+      "credits": 3,
+      "totalMaximumMarks": 125,
+      "components": [
+        {
+          "id": "fa-th",
+          "key": "FA-TH",
+          "label": "Formative Assessment - Theory (FA-TH)",
+          "max": 30,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-th",
+          "key": "SA-TH",
+          "label": "Summative Assessment - Theory (SA-TH)",
+          "max": 70,
+          "min": null,
+          "contributesToTotal": true,
+          "separatePassingRequired": false,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "theory-aggregate",
+          "type": "aggregate_min",
+          "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+          "components": [
+            "FA-TH",
+            "SA-TH"
+          ],
+          "min": 40
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Architecture and Interior Design (AD) - Semester 5",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 5, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "313007",
+      "title": "FUNDAMENTALS OF PYTHON PROGRAMMING",
+      "abbr": "FPP",
+      "code": "313007",
+      "type": "AEC",
+      "credits": 1,
+      "totalMaximumMarks": 50,
+      "components": [
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Architecture and Interior Design (AD) - Semester 5",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 5, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "314014",
+      "title": "ENTREPRENEURSHIP DEVELOPMENT AND STARTUPS",
+      "abbr": "EDS",
+      "code": "314014",
+      "type": "AEC",
+      "credits": 2,
+      "totalMaximumMarks": 100,
+      "components": [
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 50,
+          "min": 20,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 20
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 10
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Architecture and Interior Design (AD) - Semester 5",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 5, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "325001",
+      "title": "ADVANCED ARCHITECTURAL DESIGN",
+      "abbr": "AAD",
+      "code": "325001",
+      "type": "DSC",
+      "credits": 5,
+      "totalMaximumMarks": 125,
+      "components": [
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 50,
+          "min": 20,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 50,
+          "min": 20,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 20
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 20
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Architecture and Interior Design (AD) - Semester 5",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 5, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "325002",
+      "title": "INTERIOR DESIGN",
+      "abbr": "IDE",
+      "code": "325002",
+      "type": "DSC",
+      "credits": 4,
+      "totalMaximumMarks": 125,
+      "components": [
+        {
+          "id": "fa-pr",
+          "key": "FA-PR",
+          "label": "Formative Assessment - Practical (FA-PR)",
+          "max": 50,
+          "min": 20,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sa-pr",
+          "key": "SA-PR",
+          "label": "Summative Assessment - Practical (SA-PR)",
+          "max": 50,
+          "min": 20,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        },
+        {
+          "id": "sla",
+          "key": "SLA",
+          "label": "Self Learning Assessment (SLA)",
+          "max": 25,
+          "min": 10,
+          "contributesToTotal": true,
+          "separatePassingRequired": true,
+          "allowDecimal": false
+        }
+      ],
+      "passRules": [
+        {
+          "id": "fa-pr-min",
+          "type": "component_min",
+          "label": "FA-PR minimum",
+          "components": [
+            "FA-PR"
+          ],
+          "min": 20
+        },
+        {
+          "id": "sa-pr-min",
+          "type": "component_min",
+          "label": "SA-PR minimum",
+          "components": [
+            "SA-PR"
+          ],
+          "min": 20
+        },
+        {
+          "id": "sla-min",
+          "type": "component_min",
+          "label": "SLA minimum",
+          "components": [
+            "SLA"
+          ],
+          "min": 10
+        }
+      ],
+      "source": {
+        "documentTitle": "MSBTE K-Scheme Curriculum - Architecture and Interior Design (AD) - Semester 5",
+        "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+        "locator": "Official scheme table - Semester 5, Sr. No.",
+        "pages": [],
+        "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+        "verified": true,
+        "retrievedAt": "2026-12-16"
+      }
+    }
+  ],
+  "electiveGroups": [
+    {
+      "id": "group-1",
+      "label": "Elective 1",
+      "officialLabel": "Elective (Any - One )",
+      "choose": 1,
+      "options": [
+        {
+          "id": "325302",
+          "title": "FURNITURE DESIGN",
+          "abbr": "ELC",
+          "code": "325302",
+          "type": "DSE",
+          "credits": 3,
+          "totalMaximumMarks": 150,
+          "components": [
+            {
+              "id": "fa-th",
+              "key": "FA-TH",
+              "label": "Formative Assessment - Theory (FA-TH)",
+              "max": 30,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-th",
+              "key": "SA-TH",
+              "label": "Summative Assessment - Theory (SA-TH)",
+              "max": 70,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "fa-pr",
+              "key": "FA-PR",
+              "label": "Formative Assessment - Practical (FA-PR)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-pr",
+              "key": "SA-PR",
+              "label": "Summative Assessment - Practical (SA-PR)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            }
+          ],
+          "passRules": [
+            {
+              "id": "theory-aggregate",
+              "type": "aggregate_min",
+              "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+              "components": [
+                "FA-TH",
+                "SA-TH"
+              ],
+              "min": 40
+            },
+            {
+              "id": "fa-pr-min",
+              "type": "component_min",
+              "label": "FA-PR minimum",
+              "components": [
+                "FA-PR"
+              ],
+              "min": 10
+            },
+            {
+              "id": "sa-pr-min",
+              "type": "component_min",
+              "label": "SA-PR minimum",
+              "components": [
+                "SA-PR"
+              ],
+              "min": 10
+            }
+          ],
+          "source": {
+            "documentTitle": "MSBTE K-Scheme Curriculum - Architecture and Interior Design (AD) - Semester 5",
+            "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+            "locator": "Official scheme table - Semester 5, Sr. No.",
+            "pages": [],
+            "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+            "verified": true,
+            "retrievedAt": "2026-12-16"
+          }
+        },
+        {
+          "id": "325303",
+          "title": "ROAD SAFETY & MANAGEMENT",
+          "abbr": "ELC",
+          "code": "325303",
+          "type": "DSE",
+          "credits": 3,
+          "totalMaximumMarks": 150,
+          "components": [
+            {
+              "id": "fa-th",
+              "key": "FA-TH",
+              "label": "Formative Assessment - Theory (FA-TH)",
+              "max": 30,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-th",
+              "key": "SA-TH",
+              "label": "Summative Assessment - Theory (SA-TH)",
+              "max": 70,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "fa-pr",
+              "key": "FA-PR",
+              "label": "Formative Assessment - Practical (FA-PR)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-pr",
+              "key": "SA-PR",
+              "label": "Summative Assessment - Practical (SA-PR)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            }
+          ],
+          "passRules": [
+            {
+              "id": "theory-aggregate",
+              "type": "aggregate_min",
+              "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+              "components": [
+                "FA-TH",
+                "SA-TH"
+              ],
+              "min": 40
+            },
+            {
+              "id": "fa-pr-min",
+              "type": "component_min",
+              "label": "FA-PR minimum",
+              "components": [
+                "FA-PR"
+              ],
+              "min": 10
+            },
+            {
+              "id": "sa-pr-min",
+              "type": "component_min",
+              "label": "SA-PR minimum",
+              "components": [
+                "SA-PR"
+              ],
+              "min": 10
+            }
+          ],
+          "source": {
+            "documentTitle": "MSBTE K-Scheme Curriculum - Architecture and Interior Design (AD) - Semester 5",
+            "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+            "locator": "Official scheme table - Semester 5, Sr. No.",
+            "pages": [],
+            "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+            "verified": true,
+            "retrievedAt": "2026-12-16"
+          }
+        },
+        {
+          "id": "325304",
+          "title": "SITE PLANNING",
+          "abbr": "ELC",
+          "code": "325304",
+          "type": "DSE",
+          "credits": 3,
+          "totalMaximumMarks": 150,
+          "components": [
+            {
+              "id": "fa-th",
+              "key": "FA-TH",
+              "label": "Formative Assessment - Theory (FA-TH)",
+              "max": 30,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-th",
+              "key": "SA-TH",
+              "label": "Summative Assessment - Theory (SA-TH)",
+              "max": 70,
+              "min": null,
+              "contributesToTotal": true,
+              "separatePassingRequired": false,
+              "allowDecimal": false
+            },
+            {
+              "id": "fa-pr",
+              "key": "FA-PR",
+              "label": "Formative Assessment - Practical (FA-PR)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            },
+            {
+              "id": "sa-pr",
+              "key": "SA-PR",
+              "label": "Summative Assessment - Practical (SA-PR)",
+              "max": 25,
+              "min": 10,
+              "contributesToTotal": true,
+              "separatePassingRequired": true,
+              "allowDecimal": false
+            }
+          ],
+          "passRules": [
+            {
+              "id": "theory-aggregate",
+              "type": "aggregate_min",
+              "label": "Theory aggregate (FA-TH + SA-TH) - minimum 40",
+              "components": [
+                "FA-TH",
+                "SA-TH"
+              ],
+              "min": 40
+            },
+            {
+              "id": "fa-pr-min",
+              "type": "component_min",
+              "label": "FA-PR minimum",
+              "components": [
+                "FA-PR"
+              ],
+              "min": 10
+            },
+            {
+              "id": "sa-pr-min",
+              "type": "component_min",
+              "label": "SA-PR minimum",
+              "components": [
+                "SA-PR"
+              ],
+              "min": 10
+            }
+          ],
+          "source": {
+            "documentTitle": "MSBTE K-Scheme Curriculum - Architecture and Interior Design (AD) - Semester 5",
+            "documentUrl": "https://services.msbte.edu.in/scheme_digi/fetch_scheme_api",
+            "locator": "Official scheme table - Semester 5, Sr. No.",
+            "pages": [],
+            "verificationMethod": "Official curriculum HTML table fetched from MSBTE scheme API; values reconciled with the official table total row.",
+            "verified": true,
+            "retrievedAt": "2026-12-16"
+          }
+        }
+      ]
+    }
+  ]
+}

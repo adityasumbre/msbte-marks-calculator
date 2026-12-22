@@ -1,0 +1,189 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://msbte-marks-calculator/schemas/semester.schema.json",
+  "title": "MSBTE verified semester dataset",
+  "description": "Structure of public/data/<scheme>/<branch>/sem-<n>.json generated from official MSBTE scheme tables. Cross-field arithmetic invariants are checked by scripts/validate-data.ts and src/lib/validation.ts.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id", "schemeId", "scheme", "schemeShortName", "branchId", "branch", "branchCode",
+    "programmeOfficialName", "semester", "semesterLabel", "pattern", "academicYear",
+    "status", "issues", "totalCredits", "totalMaximumMarks", "officialTotals",
+    "source", "subjects", "electiveGroups"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^(k-scheme|f-scheme|i-scheme|j-scheme):[a-z0-9-]+:sem-[1-8]$" },
+    "schemeId": { "enum": ["k-scheme", "f-scheme"] },
+    "scheme": { "type": "string", "minLength": 1 },
+    "schemeShortName": { "enum": ["K", "F"] },
+    "branchId": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "branch": { "type": "string", "minLength": 1 },
+    "branchCode": { "type": "string", "minLength": 2 },
+    "programmeOfficialName": { "type": "string", "minLength": 1 },
+    "semester": { "type": "integer", "minimum": 1, "maximum": 8 },
+    "semesterLabel": { "type": "string", "pattern": "^Semester [1-8]$" },
+    "pattern": { "const": "semester" },
+    "academicYear": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}$" },
+    "status": { "const": "complete" },
+    "issues": { "type": "array", "maxItems": 0 },
+    "totalCredits": { "type": "number", "minimum": 0 },
+    "totalMaximumMarks": { "type": "number", "exclusiveMinimum": 0 },
+    "officialTotals": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["credits", "maximumMarks"],
+      "properties": {
+        "credits": { "type": "number", "minimum": 0 },
+        "maximumMarks": { "type": "number", "exclusiveMinimum": 0 }
+      }
+    },
+    "source": { "$ref": "#/$defs/semesterSource" },
+    "subjects": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/subject" }
+    },
+    "electiveGroups": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/electiveGroup" }
+    }
+  },
+  "$defs": {
+    "componentKey": { "enum": ["FA-TH", "SA-TH", "FA-PR", "SA-PR", "SLA"] },
+    "subjectSource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["documentTitle", "documentUrl", "locator", "pages", "verified"],
+      "properties": {
+        "documentTitle": { "type": "string", "minLength": 1 },
+        "documentUrl": { "type": "string", "pattern": "^https://" },
+        "locator": { "type": "string", "minLength": 1 },
+        "pages": { "type": "array", "items": { "type": "integer", "minimum": 1 } },
+        "verificationMethod": { "type": "string" },
+        "verified": { "const": true },
+        "retrievedAt": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" }
+      }
+    },
+    "semesterSource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["documentTitle", "documentUrl", "portalUrl", "request", "locator", "pages", "verified", "verifiedAt"],
+      "properties": {
+        "documentTitle": { "type": "string", "minLength": 1 },
+        "documentUrl": { "type": "string", "pattern": "^https://" },
+        "portalUrl": { "type": "string", "pattern": "^https://" },
+        "request": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["scheme", "course_code"],
+          "properties": {
+            "scheme": { "enum": ["K", "F"] },
+            "course_code": { "type": "string", "minLength": 2 }
+          }
+        },
+        "locator": { "type": "string", "minLength": 1 },
+        "pages": { "type": "array", "items": { "type": "integer", "minimum": 1 } },
+        "verified": { "const": true },
+        "verifiedAt": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "verificationNote": { "type": "string" }
+      }
+    },
+    "component": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "key", "label", "max", "min", "contributesToTotal", "separatePassingRequired", "allowDecimal"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z]+(-[a-z]+)?$" },
+        "key": { "$ref": "#/$defs/componentKey" },
+        "label": { "type": "string", "minLength": 1 },
+        "max": { "type": "number", "exclusiveMinimum": 0 },
+        "min": { "type": ["number", "null"], "minimum": 0 },
+        "contributesToTotal": { "const": true },
+        "separatePassingRequired": { "type": "boolean" },
+        "allowDecimal": { "const": false }
+      }
+    },
+    "passRule": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["id", "type", "label", "components", "min"],
+          "properties": {
+            "id": { "type": "string", "minLength": 1 },
+            "type": { "const": "aggregate_min" },
+            "label": { "type": "string", "minLength": 1 },
+            "components": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": { "$ref": "#/$defs/componentKey" }
+            },
+            "min": { "type": "number", "exclusiveMinimum": 0 }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["id", "type", "label", "components", "min"],
+          "properties": {
+            "id": { "type": "string", "minLength": 1 },
+            "type": { "const": "component_min" },
+            "label": { "type": "string", "minLength": 1 },
+            "components": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 1,
+              "items": { "$ref": "#/$defs/componentKey" }
+            },
+            "min": { "type": "number", "minimum": 0 }
+          }
+        }
+      ]
+    },
+    "subject": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id", "title", "abbr", "code", "type", "credits", "totalMaximumMarks",
+        "components", "passRules", "source"
+      ],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9]+$" },
+        "title": { "type": "string", "minLength": 1 },
+        "abbr": { "type": "string", "minLength": 1 },
+        "code": { "type": "string", "pattern": "^[0-9]{6}$" },
+        "type": { "type": "string", "minLength": 1 },
+        "credits": { "type": "number", "minimum": 0 },
+        "totalMaximumMarks": { "type": "number", "exclusiveMinimum": 0 },
+        "components": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/component" }
+        },
+        "passRules": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/passRule" }
+        },
+        "source": { "$ref": "#/$defs/subjectSource" }
+      }
+    },
+    "electiveGroup": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "label", "officialLabel", "choose", "options"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^group-[0-9]+$" },
+        "label": { "type": "string", "minLength": 1 },
+        "officialLabel": { "type": "string", "minLength": 1 },
+        "choose": { "const": 1 },
+        "options": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/subject" }
+        }
+      }
+    }
+  }
+}

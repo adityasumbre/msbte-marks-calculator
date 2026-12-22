@@ -1,0 +1,55 @@
+{
+  "version": "1.0.0",
+  "status": "indicative",
+  "title": "Indicative performance bands",
+  "disclaimer": "These percentage bands are a configurable, indicative display only. They are not the official MSBTE result classification. Whether a subject is passed or failed is decided strictly by the passing rules printed in the official scheme table for that subject.",
+  "passRulePolicy": {
+    "requiresAllSelectedSubjectsPassed": true,
+    "basis": "official-subject-pass-rules",
+    "note": "Every selected subject (including the chosen option in each elective group) must satisfy all of its official pass rules. A subject with an aggregate theory minimum must meet that minimum across FA-TH + SA-TH; FA-PR, SA-PR and SLA minima apply separately where printed."
+  },
+  "bandEvaluation": "descending-minimum-inclusive",
+  "defaultBands": {
+    "distinction": 75,
+    "first": 60,
+    "second": 50,
+    "pass": 40
+  },
+  "bands": [
+    {
+      "id": "distinction",
+      "label": "Distinction",
+      "minPercentage": 75,
+      "description": "Indicative band: 75% and above"
+    },
+    {
+      "id": "first",
+      "label": "First Class",
+      "minPercentage": 60,
+      "description": "Indicative band: 60% to below 75%"
+    },
+    {
+      "id": "second",
+      "label": "Second Class",
+      "minPercentage": 50,
+      "description": "Indicative band: 50% to below 60%"
+    },
+    {
+      "id": "pass",
+      "label": "Pass Class",
+      "minPercentage": 40,
+      "description": "Indicative band: 40% to below 50%"
+    },
+    {
+      "id": "fail",
+      "label": "Fail",
+      "minPercentage": 0,
+      "description": "Any selected subject does not satisfy its official pass rules, or the percentage is below the configured pass threshold"
+    }
+  ],
+  "ui": {
+    "editableThresholds": ["distinction", "first", "second", "pass"],
+    "minPercentage": 0,
+    "maxPercentage": 100
+  }
+}

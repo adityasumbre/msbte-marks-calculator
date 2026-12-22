@@ -1,0 +1,43 @@
+# Dependencies
+/node_modules/
+
+# Next.js build output
+/.next/
+/out/
+/build/
+/next-env.d.ts
+*.tsbuildinfo
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Logs and test output
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+/coverage/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Generated modernization runtime hooks
+/.github/modernize/.runtime/
+
+# Downloaded official source archives (keep local; publish derived datasets)
+/research/raw/
+
+# Local source-fetch scratch files
+/econtent.html
+/headers.txt
