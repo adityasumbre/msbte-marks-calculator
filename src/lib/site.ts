@@ -57,11 +57,12 @@ export const ADS_ENABLED = ADSENSE_CLIENT.length > 0;
  */
 export const ADSENSE_SLOT = env.adsenseSlot?.trim() || '';
 
-/** Privacy-friendly analytics provider: 'plausible' | 'umami' | '' (disabled). */
+/** Analytics provider: 'plausible' | 'umami' | 'vercel' | '' (disabled). */
 export const ANALYTICS_PROVIDER = (env.analyticsProvider?.trim().toLowerCase() || '') as
   | ''
   | 'plausible'
-  | 'umami';
+  | 'umami'
+  | 'vercel';
 
 /** Domain reported to the analytics provider (defaults to the production host). */
 export const ANALYTICS_DOMAIN = env.analyticsDomain?.trim() || '';
