@@ -79,7 +79,12 @@ export const metadata: Metadata = {
       'max-video-preview': -1,
     },
   },
-  ...(ADSENSE_CLIENT ? { other: { 'google-adsense-account': ADSENSE_CLIENT } } : {}),
+  ...({
+    other: {
+      ...(ADSENSE_CLIENT ? { 'google-adsense-account': ADSENSE_CLIENT } : {}),
+      'google-site-verification': 'XRtX_EZP_8ak4ji8YqYy6zZwKZyl5rIrMt6rhQBbyU0',
+    },
+  }),
 };
 
 export const viewport: Viewport = {
